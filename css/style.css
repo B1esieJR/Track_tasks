@@ -1,0 +1,15 @@
+.container{
+    margin: auto;
+}
+.notification{
+    font-size: 18px;
+    color:green;
+    margin-top: 10px;
+
+}
+.notification_active{
+    display: block;
+}
+.notification_hidden{
+    display: none;
+}
